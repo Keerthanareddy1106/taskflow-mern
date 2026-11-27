@@ -13,7 +13,7 @@
 
 **Organize your work. Track your progress. Stay productive.**
 
-[Features](#-features) • [Live Demo](#-live-demo) • [Quick Start](#-quick-start) • [API Docs](#-rest-api-reference) • [Tech Stack](#️-tech-stack)
+[Features](#-features) • [Screenshots](#-screenshots) • [Quick Start](#-quick-start) • [API Docs](#-rest-api-reference) • [Tech Stack](#️-tech-stack)
 
 </div>
 
@@ -21,9 +21,17 @@
 
 ## 📸 Screenshots
 
-| Login | Dashboard | Tasks |
-|-------|-----------|-------|
-| Secure JWT login | Stats & progress overview | Search, filter, sort, CRUD |
+| Login | Dashboard |
+|:---:|:---:|
+| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) |
+
+| Create Task Modal | My Tasks (Search, Filter & Sort) |
+|:---:|:---:|
+| ![Create Task](docs/screenshots/create-task.png) | ![My Tasks](docs/screenshots/tasks.png) |
+
+| User Profile | MongoDB Atlas Collections |
+|:---:|:---:|
+| ![Profile](docs/screenshots/profile.png) | ![MongoDB Atlas](docs/screenshots/mongodb-atlas.png) |
 
 ---
 
